@@ -168,6 +168,7 @@ export function appendRecords(records, entries, labelOverrides = []) {
 const compact = (r) => ({
 	slug: r.slug,
 	displayName: r.displayName,
+	...(r.kind ? { kind: r.kind } : {}),
 	category: r.category,
 	subcategory: r.subcategory,
 	aliases: r.aliases,
@@ -201,7 +202,8 @@ export function appendCompact(doc, entries) {
 	return out;
 }
 export const metadataRow = (r, privateDataset = false) => ({
-	kind: "food",
+	// Non-food additions (household, personal, pet) carry their kind; food rows omit it.
+	kind: r.kind ?? "food",
 	...(privateDataset
 		? {
 				image_license_recommendation: "CC0-1.0",

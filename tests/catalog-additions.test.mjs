@@ -24,6 +24,7 @@ import {
 	applyCanonicalAdditions,
 	imageVariants,
 	installCanonicalAdditions,
+	metadataRow,
 } from "../src/catalog-additions.mjs";
 const staged = JSON.parse(readFileSync(join(fixtureRoot, "manifest.json")));
 const fixture = () => {
@@ -337,6 +338,20 @@ test("required public food-kind Parquet column is populated and replay matches",
 			(await applyCanonicalAdditions({ root, write: true })).status,
 			"already-applied",
 		);
+	} finally {
+		rmSync(root, { recursive: true, force: true });
+	}
+});
+test("non-food additions keep their kind in compact and Parquet rows; food stays food", () => {
+	const { root, e } = setup();
+	try {
+		const household = structuredClone(e);
+		household.record.kind = "household";
+		const doc = appendCompact({ recordsBySlug: {}, aliases: {} }, [household]);
+		assert.equal(doc.recordsBySlug[e.record.slug].kind, "household");
+		assert.equal(metadataRow(household.record).kind, "household");
+		assert.equal(metadataRow(e.record).kind, "food");
+		assert.equal("kind" in appendCompact({ recordsBySlug: {}, aliases: {} }, [e]).recordsBySlug[e.record.slug], false);
 	} finally {
 		rmSync(root, { recursive: true, force: true });
 	}

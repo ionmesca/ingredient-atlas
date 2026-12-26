@@ -1,4 +1,5 @@
-export type IngredientImageVariant = "original" | "webp512" | "png512";
+type DatasetVariant = "original" | "webp512" | "png512";
+export type IngredientImageVariant = DatasetVariant | "reviewedWebp512";
 export type CatalogItemKind = "food" | "household" | "personal" | "pet";
 
 export type IngredientImageResult = {
@@ -19,6 +20,8 @@ export type IngredientImageResult = {
     taxonomyImageStatus?: string | null;
     datasetStatus: string;
     duplicateApprovedJobs: number;
+    reviewSha256?: string;
+    method?: "new-picture" | "atlas-retake";
   };
 };
 
@@ -36,7 +39,7 @@ export type IngredientRecord = {
   displayName: string;
   kind?: CatalogItemKind;
   category: string;
-  images: Record<IngredientImageVariant, IngredientImageAsset>;
+  images: Record<DatasetVariant, IngredientImageAsset>;
   license: IngredientImageResult["license"];
   review: IngredientImageResult["review"] & {
     sourceSlugs?: string[];

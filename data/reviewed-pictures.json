@@ -1,0 +1,1746 @@
+{
+  "ajwain": {
+    "displayName": "Ajwain",
+    "category": "spices",
+    "sha256": "5fee3b37f2febe5e29228c49478ceacb0d066fc056764ccb383aa62a815cd82e",
+    "bytes": 55408,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "amchur": {
+    "displayName": "Amchur (Mango Powder)",
+    "category": "spices",
+    "sha256": "235e5da86fd766e646a8185d474bc9d0ce90ff1c2e09f3ab29c7deab8aa2ac9d",
+    "bytes": 42136,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "anchovy-paste": {
+    "displayName": "Anchovy Paste",
+    "category": "condiments",
+    "sha256": "c82a45418f678eb1a66f03239cdf992b9de7016bb844c60ee3227d619d701a8c",
+    "bytes": 52734,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "artichoke": {
+    "displayName": "Artichoke",
+    "category": "produce",
+    "sha256": "ede665e909bbd83e6a33817538eb933cee890730a956bcd6cb31ea9b4be04d58",
+    "bytes": 37090,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "asafoetida": {
+    "displayName": "Asafoetida",
+    "category": "spices",
+    "sha256": "f667cd70bc7ab9104596f3dc075c184e14fe417785f705b0962d61bdc1592cda",
+    "bytes": 63568,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "asparagus": {
+    "displayName": "Asparagus",
+    "category": "produce",
+    "sha256": "cc637a2112d070dc0d5c2f41e34f98f53fe8073625aef1ed5219f8442d20128a",
+    "bytes": 45958,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "bacon": {
+    "displayName": "Bacon",
+    "category": "meat",
+    "sha256": "4298b660f87b92b554ce3e5a9cd7c6a7748c63fbbf04ca1cd36bd5b8d69f39d1",
+    "bytes": 45430,
+    "method": "new-picture",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "bacon-bits": {
+    "displayName": "Bacon Bits",
+    "category": "meat",
+    "sha256": "84981c65926540b79a51aa4a3c80dfd6c3f16df1535ec310976e7edb945cc936",
+    "bytes": 80568,
+    "method": "atlas-retake",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "bacon-fat": {
+    "displayName": "Bacon Fat",
+    "category": "pantry",
+    "sha256": "1b978a19224c1c5de0848c2d21c21519bcb901f38019658d86f0a525a0c2131a",
+    "bytes": 38440,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "bakers-ammonia": {
+    "displayName": "Baker’s Ammonia",
+    "category": "pantry",
+    "sha256": "36c2e7616147d60ba77aafd1f1d61b1dc4a205b6310f10933804b98a4f206ee3",
+    "bytes": 44278,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "barley-malt-syrup": {
+    "displayName": "Barley Malt Syrup",
+    "category": "pantry",
+    "sha256": "6d726abb1ba48ce5e9a4e3b2a1feb2a34507eee0cc6e60521075a4c2252a6618",
+    "bytes": 57386,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "bean-jar-liquid": {
+    "displayName": "Bean Packing Liquid",
+    "category": "pantry",
+    "sha256": "9901a1d3bb20efdd14d489091e752876de0c67cfb1c4f73b1ac522f12ae5b26f",
+    "bytes": 40474,
+    "method": "new-picture",
+    "reviewSha256": "5e887e49cdcee81084386fe827104614a3f38aadecca2b500a9faf05f5486908"
+  },
+  "beef-short-rib": {
+    "displayName": "Beef Short Rib",
+    "category": "meat",
+    "sha256": "6554fc66e5b96be530f3e2780a89ed316569a79d8f12bfe074847d82925adc0f",
+    "bytes": 71120,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "beef-steak": {
+    "displayName": "Beef Steak",
+    "category": "meat",
+    "sha256": "14fc7a300372c067165e9080bdb38dab0070bfb9f502d0a2fe3eeb11f3f76f3d",
+    "bytes": 52894,
+    "method": "new-picture",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "beef-suet": {
+    "displayName": "Beef Suet",
+    "category": "meat",
+    "sha256": "ec507bb912a506e9db00f3a7cc718e65992a3dfb1d880c123ba8e0e6b396e9eb",
+    "bytes": 41454,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "bhajani-flour": {
+    "displayName": "Bhajani Flour",
+    "category": "grains",
+    "sha256": "5d7d971eb0e0174d8059fea4e9edbc5b51af4f7bcc9b5b92481a42f2d1e1972d",
+    "bytes": 63336,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "black-olives": {
+    "displayName": "Black Olives",
+    "category": "produce",
+    "sha256": "3415c55790d8d167a9f7ae7658b86f743e89983272b10be8a8a8ac1d77a6ea46",
+    "bytes": 54892,
+    "method": "new-picture",
+    "reviewSha256": "a595b66a7fff9440db14f21c3fa8e1d7d917bf3bdc1a911168f7a8e105bd936c"
+  },
+  "boneless-pork-chops": {
+    "displayName": "Boneless pork chops",
+    "category": "meat",
+    "sha256": "667de6b8d78c9ef96114cdb5bd6c8ef4d44cef2ee6027f627ce4eb7f3e023c13",
+    "bytes": 56548,
+    "method": "atlas-retake",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "brown-sugar": {
+    "displayName": "Brown Sugar",
+    "category": "pantry",
+    "sha256": "0ee287e67149d892e1ed0828cf834b9b7854ad664cc88a1a54a64913db5b001f",
+    "bytes": 65562,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "burrata": {
+    "displayName": "Burrata",
+    "category": "dairy",
+    "sha256": "e55471003878344ace27c68c9fc66034d8fa41e7851db48aeb8151de9fde7749",
+    "bytes": 18996,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "cajun-seasoning": {
+    "displayName": "Cajun Seasoning",
+    "category": "spices",
+    "sha256": "81ffefaaa0bbab7caea5c72e2b41bde0ea1136bac1e2a6263f47b93eb9786a98",
+    "bytes": 73982,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "candied-orange-peel": {
+    "displayName": "Candied Orange Peel",
+    "category": "pantry",
+    "sha256": "7b9979760c00c77e662e41e15854c0ffc7e92eeb4292f8dd96197bb6425150e0",
+    "bytes": 76496,
+    "method": "new-picture",
+    "reviewSha256": "f087d4e411cb79071a788d125f8879406ea317d4ac48a1100a3c63156a346deb"
+  },
+  "candlenut": {
+    "displayName": "Candlenuts",
+    "category": "nuts",
+    "sha256": "4dbf93197e263dd292914f59c40ef4c80c7bf0d8586972ad3cbd6cfd1f5e1afb",
+    "bytes": 43316,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "canned-luncheon-meat": {
+    "displayName": "Luncheon Meat",
+    "category": "meat",
+    "sha256": "5ed445d479f00f39c8f2f387569410b13a7cf2f6b76acd4efbdc75bb9f32d379",
+    "bytes": 34372,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "canned-pumpkin": {
+    "displayName": "Canned Pumpkin",
+    "category": "pantry",
+    "sha256": "6809ed1102133cc431f2abde46fd5667e5aa30e37633a2241f6578b60fa3282d",
+    "bytes": 41232,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "canned-sliced-mushrooms": {
+    "displayName": "Canned Mushrooms",
+    "category": "produce",
+    "sha256": "58ca80506e4a6e93a29864103318cbb9f433542b90ed992c13914d9a4e51359f",
+    "bytes": 50900,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "canned-tomatoes": {
+    "displayName": "Canned Tomatoes",
+    "category": "pantry",
+    "sha256": "8525c91c5006d28244bd96f88066550057d8e5cb8bc8d6070576289e51cf83a0",
+    "bytes": 33558,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "canned-tuna-drained": {
+    "displayName": "Drained Canned Tuna",
+    "category": "seafood",
+    "sha256": "6b3b5dff3c3cd529a179a1a17985c804edb7f63037c719719a3611a1494a72e0",
+    "bytes": 52570,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "carrot": {
+    "displayName": "Carrot",
+    "category": "produce",
+    "sha256": "6ed44afe8cdf03a2b2683ca0dba905f768cdabb317a6440a7b46d581239daac3",
+    "bytes": 50970,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "cavatappi-pasta": {
+    "displayName": "Cavatappi",
+    "category": "grains",
+    "sha256": "a19550ee03e4ecd44f2b8f48d0f87c72dec9a75693b77c7eca00567db77f9b9d",
+    "bytes": 45578,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chicken-bouillon-paste": {
+    "displayName": "Chicken Bouillon Paste",
+    "category": "pantry",
+    "sha256": "5e6779c1d67794f64168ff0c5b328c1d85f74b962879d9e2bbb451b1d88379c5",
+    "bytes": 51548,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chicken-breast": {
+    "displayName": "Chicken Breast",
+    "category": "meat",
+    "sha256": "7e5fe56c4cdde7674a3013004b30658cf56e181ac1560c230a098904d361be6d",
+    "bytes": 46194,
+    "method": "new-picture",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "chicken-broth": {
+    "displayName": "Chicken Broth",
+    "category": "pantry",
+    "sha256": "d3b74393485e27bee81e7b1d6909c64dfc6b1228c46ef383fd93c78bb7f9e35c",
+    "bytes": 71708,
+    "method": "new-picture",
+    "reviewSha256": "0bba61637e3cea248eb33810529041beebb3abe4d6c91800ba78054b43d89a4a"
+  },
+  "chili-powder": {
+    "displayName": "Chili Powder",
+    "category": "spices",
+    "sha256": "6becdb4eb7d2400f9adb80cf192ddb720df269e066e8b6a3c958619bb8646e30",
+    "bytes": 46294,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "chilli-garlic-sauce": {
+    "displayName": "Chilli Garlic Sauce",
+    "category": "condiments",
+    "sha256": "56eb8d06936bde41d9a7c060b65051232cafe08eaa10efcecb37fbe4f2db60af",
+    "bytes": 61686,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chilli-honey": {
+    "displayName": "Hot Honey",
+    "category": "condiments",
+    "sha256": "990a717d7bf77b5f94f28cd6d6ff4fbe7b15b7ba00e1f00c3370add5c7290011",
+    "bytes": 57602,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chinese-celery": {
+    "displayName": "Chinese Celery",
+    "category": "herbs",
+    "sha256": "db87b6189fc22cc71f070ca525eb114b192586530ceac150f1ac7e0c0976ff1b",
+    "bytes": 63258,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chinese-eggplant": {
+    "displayName": "Chinese Eggplant",
+    "category": "produce",
+    "sha256": "ea92f7a678f650a94a8d985b9eb807367cb6e292c19f6c0057b73b618b6c2dc8",
+    "bytes": 44350,
+    "method": "new-picture",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "chinese-five-spice": {
+    "displayName": "Chinese Five-Spice",
+    "category": "spices",
+    "sha256": "e228b6f3b3709029c88c3b1425f24ecbf3ce58b93652ff0ba51cf06edaa4b496",
+    "bytes": 51454,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "chinese-garlic-chives": {
+    "displayName": "Garlic Chives",
+    "category": "herbs",
+    "sha256": "b20948a0ad6d5e52cde0699e02ad5152d58c7bb3c9a6c5cb11193b4cce816781",
+    "bytes": 39160,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "chipotle-paste-unspecified": {
+    "displayName": "Chipotle Paste (Unspecified)",
+    "category": "condiments",
+    "sha256": "be9157959ec7988a8ef0411a9cc236e1c36aef859ad97652edd1bd7c715a55cf",
+    "bytes": 43826,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "chocolate-cappuccino-powder": {
+    "displayName": "Chocolate Cappuccino Powder",
+    "category": "beverages",
+    "sha256": "b4a587d23ad8454d7334c6750972f2b01ccc1cc2726ec6a29e93f9585f48fdc3",
+    "bytes": 80188,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "cinnamon-or-honey-butter": {
+    "displayName": "Cinnamon Butter or Honey Butter",
+    "category": "dairy",
+    "sha256": "aa7e556cc2d2cf767c74b39cba672a205f18afef91c76f15988342d45e513322",
+    "bytes": 60892,
+    "method": "new-picture",
+    "reviewSha256": "9f95342d1ff88522457a828d454304e2868a50a73c10dca8850740fda53ca5f3"
+  },
+  "cleaned-lamb-intestines": {
+    "displayName": "Lamb Intestines",
+    "category": "meat",
+    "sha256": "a4897f49a6ff7c358cea7eab0fb7453f7e26d85a9b862a9fa673cbdee023d51a",
+    "bytes": 45718,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "coconut": {
+    "displayName": "Coconut",
+    "category": "nuts",
+    "sha256": "4c9df90dc04662c6cb8aa8718c4df2a07b039239c880030f34a809e2588fc1cb",
+    "bytes": 51300,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "coconut-cream-canned": {
+    "displayName": "Coconut Cream (Canned)",
+    "category": "nuts",
+    "sha256": "153acb21ee5650fab62a0c4bdee31da18bd5dc6ccd0db5a7dfcb6627dc6ca2b3",
+    "bytes": 26694,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "coconut-flakes": {
+    "displayName": "Coconut Flakes",
+    "category": "nuts",
+    "sha256": "30006192d12c86c2a170fd795e5dfc62bc8937d73adc2ac7879622d20d100abf",
+    "bytes": 25384,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "coconut-sugar": {
+    "displayName": "Coconut Sugar",
+    "category": "pantry",
+    "sha256": "42a2d765e5f5d4bf15a1526639f1e4e255f4dd064d5e22ccc8a7e67ac7be2ba0",
+    "bytes": 45564,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "condensed-chicken-soup": {
+    "displayName": "Condensed Cream of Chicken Soup",
+    "category": "pantry",
+    "sha256": "b06aced134160e38c0c2ce3051b14eb2072c2d73a37b2e5b83ec5a6b451c8e0f",
+    "bytes": 39412,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "condensed-mushroom-soup": {
+    "displayName": "Condensed Cream of Mushroom Soup",
+    "category": "pantry",
+    "sha256": "7210f6f2c1e3d198efaa17239d73e8053d72f91d60130f851b0106defc6f21e4",
+    "bytes": 40804,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "cooked-chicken": {
+    "displayName": "Cooked Chicken",
+    "category": "meat",
+    "sha256": "d0340392ca9f06bde313c0fb41221000258a0bdada2a6b9a32f37bb3ad9072b0",
+    "bytes": 59464,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "cooked-puy-lentils": {
+    "displayName": "Cooked Puy Lentils",
+    "category": "pantry",
+    "sha256": "b412756b2576bea012f658992d753a0afaf3a3e088d293e662c967000c21df4e",
+    "bytes": 40882,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "coriander": {
+    "displayName": "Coriander",
+    "category": "spices",
+    "sha256": "ffed9e831e8dc237d8686fc07761396ca12822b38ca03a78e924ab922f350b46",
+    "bytes": 44592,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "coriander-leaf": {
+    "displayName": "Coriander Leaf",
+    "category": "spices",
+    "sha256": "8b7f8bf201a2770636a368e5f873cc21552b0d1e802cade3bbda031e874cbdb9",
+    "bytes": 62566,
+    "method": "new-picture",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "cornstarch": {
+    "displayName": "Cornstarch",
+    "category": "grains",
+    "sha256": "ad60a64c895d7f7219906cdb6c9c64aa1afd049cb1505534c191ab8954995bed",
+    "bytes": 57520,
+    "method": "new-picture",
+    "reviewSha256": "8b622695d402eb64795cd7d97bea2c9a24759bca1545c7f6858ddcad63320bda"
+  },
+  "cotija-cheese": {
+    "displayName": "Cotija Cheese",
+    "category": "dairy",
+    "sha256": "a4d2959a721f2efb2c53be58ae6f6b7aea8ae26835480d69824be87769f3a5a3",
+    "bytes": 31460,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "cranberry": {
+    "displayName": "Cranberry",
+    "category": "produce",
+    "sha256": "88e24aaa0d66e5d4968f99d7382b71c22138db70c9d4118654de0d2234940b75",
+    "bytes": 54682,
+    "method": "new-picture",
+    "reviewSha256": "e89820ccc54df0fd01f5e8baf7ad8ea5f4d5383a1ca39757f0ee03b62e95bc97"
+  },
+  "cream-of-tartar": {
+    "displayName": "Cream of Tartar",
+    "category": "pantry",
+    "sha256": "950162042c41b82624c44f6457fe552f171039eccc0987ded25645924691af0f",
+    "bytes": 36022,
+    "method": "atlas-retake",
+    "reviewSha256": "94b3de3c0a6a040a988cc6c6eec9be494bc5e63fcda66aa74e9e60209c81d579"
+  },
+  "crispy-tortilla-strips": {
+    "displayName": "Tortilla Strips",
+    "category": "snacks",
+    "sha256": "ad7cd377a1176537e595f85964b97594a6b39447feaff71a9481fbd3e5b4bff9",
+    "bytes": 58144,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "cumin": {
+    "displayName": "Cumin",
+    "category": "spices",
+    "sha256": "78033d0ab9a450b38ac3c16f8961b2f6de395d84070f75063c108e50c4838bdf",
+    "bytes": 66190,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "dark-chocolate": {
+    "displayName": "Dark Chocolate",
+    "category": "pantry",
+    "sha256": "08d1391a5fd3c7f6dd7c8c419dd91255c8860c053459b32334b6e0eaea1bfc26",
+    "bytes": 47316,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "date-paste": {
+    "displayName": "Date Paste",
+    "category": "pantry",
+    "sha256": "b57065e0123e1d8a36a7fc027caeeaa65aa9b5e40237d3b7747b773bcf4db86b",
+    "bytes": 75910,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dijon-mustard": {
+    "displayName": "Dijon Mustard",
+    "category": "condiments",
+    "sha256": "11264221a0e1dc40feff1c0329b9bc003bc82161f3ac302551d1867af7c44266",
+    "bytes": 19906,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "dill-pickle-brine": {
+    "displayName": "Dill Pickle Brine",
+    "category": "pantry",
+    "sha256": "faf0594a2cf16c0c802bdf3da38d153d682acf88d17f3bd9b5e05bd372782c95",
+    "bytes": 32800,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dill-pickles": {
+    "displayName": "Dill Pickles",
+    "category": "produce",
+    "sha256": "4adc4b0f847694621f77692130b539815983a35e8e2adde6e1e46cc46d27a816",
+    "bytes": 57990,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "doenjang": {
+    "displayName": "Doenjang",
+    "category": "condiments",
+    "sha256": "33f8d7f2d6f9a3c8f1b7acebad087aa2c43ca8dfa967a13fd7aa87713fe2282d",
+    "bytes": 42868,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "dried-chinese-red-chillies": {
+    "displayName": "Dried Chinese Red Chillies",
+    "category": "spices",
+    "sha256": "3cb06b96ddbf73b088a22f2f321b6aa510066d86d90647e98a64d8a2226b349c",
+    "bytes": 57676,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dried-fava-bean": {
+    "displayName": "Dried Fava Bean",
+    "category": "legumes",
+    "sha256": "c1e331ea323292977b9f94acf9cbfbd36cacfdeed08503a6a11573e259708170",
+    "bytes": 42484,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "dried-fenugreek-leaves": {
+    "displayName": "Dried Fenugreek Leaves",
+    "category": "herbs",
+    "sha256": "b88bfaa3f4f91ef17c274e34a8ffe78bb2350209816623453671246845aaeaf5",
+    "bytes": 64430,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dried-kashmiri-chillies": {
+    "displayName": "Dried Kashmiri Chillies",
+    "category": "spices",
+    "sha256": "38853755891a4843d39ae93912e7550a2b7fa4c832fabcc347b2c7448fbcee18",
+    "bytes": 50480,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dried-milk-powder": {
+    "displayName": "Milk Powder",
+    "category": "dairy",
+    "sha256": "f8886a8eda7e9e8547f69904b1cc0d112d7d9344f548ee595a0089dd18ff7726",
+    "bytes": 64780,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dried-parsley": {
+    "displayName": "Dried Parsley",
+    "category": "spices",
+    "sha256": "7807add8373d4978405c15813f1717dc5b90946f12569a6c38704d4cc596f2f4",
+    "bytes": 51198,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "dried-rosemary": {
+    "displayName": "Dried Rosemary",
+    "category": "spices",
+    "sha256": "bc87f771ea39d0bd52ccdd5e7e69989831454edab6a5ee251bda33acfbb334f9",
+    "bytes": 44770,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "duck-fat": {
+    "displayName": "Duck Fat",
+    "category": "pantry",
+    "sha256": "f2514b40b4a5f5bfdf2daeb0e7f6b4e6c74b85e667b403fb2023d2b028139bbe",
+    "bytes": 49108,
+    "method": "new-picture",
+    "reviewSha256": "9f95342d1ff88522457a828d454304e2868a50a73c10dca8850740fda53ca5f3"
+  },
+  "dumpling-dipping-sauce": {
+    "displayName": "Dumpling Sauce",
+    "category": "condiments",
+    "sha256": "5a4bcd5512510319a76ea4928b892037ecf4c6d85e36280e01cd71c67b525114",
+    "bytes": 27636,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "dutch-process-cocoa": {
+    "displayName": "Dutch Process Cocoa",
+    "category": "pantry",
+    "sha256": "53ad4f4de5e41b02aa94ed02f55b5a5a8fd7b3776e33236204cfc64161996ed1",
+    "bytes": 48512,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "edamame": {
+    "displayName": "Edamame",
+    "category": "legumes",
+    "sha256": "eb329e58b03aafa3080df7323adbcf0276e7cfa8f009c0b73b257dc91444da81",
+    "bytes": 38902,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "evaporated-milk": {
+    "displayName": "Evaporated Milk",
+    "category": "dairy",
+    "sha256": "4c69efcf9fc186b3df3fa986782b59b6d2a0aade858af84fcefff3e0684d6e2c",
+    "bytes": 22604,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "fennel-fronds": {
+    "displayName": "Fennel Fronds",
+    "category": "produce",
+    "sha256": "7057461ccaa16b58ef40c4c7374c521f0367d0ebac291ec293f2289dcf16ce63",
+    "bytes": 123876,
+    "method": "new-picture",
+    "reviewSha256": "3f6011f8cabf9e493c8cef7fe1f308a78e58c5a33a483b2ff56802251ba7f8ab"
+  },
+  "fennel-seed": {
+    "displayName": "Fennel Seed",
+    "category": "spices",
+    "sha256": "45eeb3d17c71ce13ba94e038bfc691cb5f47f29de7e2b8e3f7b004556e7234fe",
+    "bytes": 66998,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "feta": {
+    "displayName": "Feta",
+    "category": "dairy",
+    "sha256": "6d236190b7031291caf8823b8aef7d6567fc656a7f9ccfe45fe35ed0b5d2d47e",
+    "bytes": 51826,
+    "method": "new-picture",
+    "reviewSha256": "9f95342d1ff88522457a828d454304e2868a50a73c10dca8850740fda53ca5f3"
+  },
+  "flax-meal": {
+    "displayName": "Flax Meal",
+    "category": "nuts",
+    "sha256": "8c167c0263559e844b6a7e5125bb2934701bf93e0c3bc4524cd08c0c2e7f64b6",
+    "bytes": 56436,
+    "method": "atlas-retake",
+    "reviewSha256": "94b3de3c0a6a040a988cc6c6eec9be494bc5e63fcda66aa74e9e60209c81d579"
+  },
+  "french-fries": {
+    "displayName": "French Fries",
+    "category": "prepared-foods",
+    "sha256": "a367f7f6a400e224122f57f38a4db0a1261962577b0546391b3f12fb088329d1",
+    "bytes": 44506,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "fresh-berries-unspecified": {
+    "displayName": "Fresh Berries (Unspecified)",
+    "category": "produce",
+    "sha256": "9f4e5bf1ff1494112f5586755e95bd13b714754b49145239d37133fa093e8975",
+    "bytes": 61238,
+    "method": "new-picture",
+    "reviewSha256": "b451ea843bfeb6cf83ae581e9c10aa002518b4e49789d829909f013687894024"
+  },
+  "fresh-chives": {
+    "displayName": "Fresh Chives",
+    "category": "herbs",
+    "sha256": "fc6461942b984789b098940fc265f298e24838bc235369d2bf8756dea7c4e0af",
+    "bytes": 42286,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "fresh-egg-pasta": {
+    "displayName": "Fresh Egg Pasta",
+    "category": "grains",
+    "sha256": "67bc27c90c61b56a04151b87505eb0d38284601d18e2248ca12795e5a7382aba",
+    "bytes": 60674,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "fresh-pork-chorizo": {
+    "displayName": "Fresh Pork Chorizo",
+    "category": "meat",
+    "sha256": "775e817a334ae6e2c6b2ba04902ec6263fc28c5eaab7a0f20757c4e3a95eef42",
+    "bytes": 52300,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "fresh-turmeric-root": {
+    "displayName": "Fresh Turmeric Root",
+    "category": "produce",
+    "sha256": "38716a13b6c149ab104271257ae42738c6bd09422fe6c9a57270d4be3b1fa1b6",
+    "bytes": 49660,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "frozen-vegetable-gyoza": {
+    "displayName": "Frozen Vegetable Gyoza",
+    "category": "frozen",
+    "sha256": "64d46e546d4f908cc46ac77038ce07869beab17bd58af009e1ff50d37dd22847",
+    "bytes": 20210,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "garlic-powder": {
+    "displayName": "Garlic Powder",
+    "category": "spices",
+    "sha256": "9382a14f187a6563d6c22dc0c8d7e7d2571e2e1010e2abbfb1c18f29d493a946",
+    "bytes": 36084,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "gelatin": {
+    "displayName": "Gelatin",
+    "category": "pantry",
+    "sha256": "324ee3d18fd25e35091365f31a2002727dd86d93027d44570cf83c55d9eb0066",
+    "bytes": 41988,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "gochujang": {
+    "displayName": "Gochujang",
+    "category": "condiments",
+    "sha256": "7f4a281b6f373bdbe281d8ab3a8007068c756cb71f432ca88cf85035236f6033",
+    "bytes": 41592,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "golden-seedless-raisins": {
+    "displayName": "Golden Raisins",
+    "category": "produce",
+    "sha256": "8384d8e83efba9a7dab55fe016df611ff3ca5a29e9804eab7cf691bf053d5823",
+    "bytes": 41980,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "graham-cracker-crumbs": {
+    "displayName": "Graham Cracker Crumbs",
+    "category": "pantry",
+    "sha256": "f0c662ec0728ccf6700dd4441a22f44a7c134e742e01a3d643a6bc8228b5a6af",
+    "bytes": 68460,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "grapeseed-oil": {
+    "displayName": "Grapeseed Oil",
+    "category": "pantry",
+    "sha256": "94d7b1bf33297f314cffa94d78af0b8c7481f09a0e525f26d0543e08c77767dd",
+    "bytes": 39380,
+    "method": "atlas-retake",
+    "reviewSha256": "94b3de3c0a6a040a988cc6c6eec9be494bc5e63fcda66aa74e9e60209c81d579"
+  },
+  "grated-parmesan-cheese": {
+    "displayName": "Grated Parmesan Cheese",
+    "category": "dairy",
+    "sha256": "aa2a519eeb888073a0acc93b36e7df7550c58e70ddb515a142a8a662ac9e6d81",
+    "bytes": 63268,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "grated-queso": {
+    "displayName": "Shredded Queso",
+    "category": "dairy",
+    "sha256": "4a0a7a25ba39ea9a77d9fa6dd6b9a5e2c68c29a954f2298f7341c6eccb0a1e45",
+    "bytes": 42196,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "green-bean": {
+    "displayName": "Green Bean",
+    "category": "produce",
+    "sha256": "9ac253e84c54479aa454b583fe5e9312501b6e9c2c0d925928c26b5e86460065",
+    "bytes": 38460,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "green-cardamom": {
+    "displayName": "Green Cardamom",
+    "category": "spices",
+    "sha256": "f4487da23c81eec8fda7fa45a4d851412929674d415529a7c1f54a41a04c7898",
+    "bytes": 45430,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "green-peppercorns-brined-unspecified": {
+    "displayName": "Green Peppercorns in Brine (Unspecified Product)",
+    "category": "spices",
+    "sha256": "8a093e345407a6eba3d50f7abbec1a59c08e31bf265dffb34ae870c6058a28a4",
+    "bytes": 63888,
+    "method": "new-picture",
+    "reviewSha256": "b451ea843bfeb6cf83ae581e9c10aa002518b4e49789d829909f013687894024"
+  },
+  "grits": {
+    "displayName": "Grits",
+    "category": "grains",
+    "sha256": "86f9c683477718dfc65cc210f1a97ac6096e4869848c996e19b209ee5943ebaa",
+    "bytes": 70194,
+    "method": "new-picture",
+    "reviewSha256": "d6d90905e4d84df8f551e6650d9e35e068d04dbc985a7c3a3e425e25d23a4bc8"
+  },
+  "ground-allspice": {
+    "displayName": "Ground Allspice",
+    "category": "spices",
+    "sha256": "ffd85a23c0e86e68a37791b2623a6053123b43be85ad4ec7d765807efdfba341",
+    "bytes": 66104,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "ground-beef": {
+    "displayName": "Ground Beef",
+    "category": "meat",
+    "sha256": "b111fce0f29e19e3a4e4062e6440fcc00017113d48cc024c65cb75e32632ecaa",
+    "bytes": 70640,
+    "method": "new-picture",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "ground-clove": {
+    "displayName": "Ground Clove",
+    "category": "spices",
+    "sha256": "6af0f2e5ed41712519012ec293d290acccd7ac0f271ba3268e98764fa0c22528",
+    "bytes": 50890,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "ground-cumin": {
+    "displayName": "Ground Cumin",
+    "category": "spices",
+    "sha256": "957f1d9358853bb44fb54796a21be4a7843de4d6ff008581b42dbd8ba3b0d78b",
+    "bytes": 73696,
+    "method": "new-picture",
+    "reviewSha256": "d6d90905e4d84df8f551e6650d9e35e068d04dbc985a7c3a3e425e25d23a4bc8"
+  },
+  "ground-mastic": {
+    "displayName": "Ground Mastic",
+    "category": "spices",
+    "sha256": "bd4c269f05c0924a746a2331442d1ade1a56a4aa2e924f9df5ebee8f9629b034",
+    "bytes": 77992,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "ham-slices": {
+    "displayName": "Ham Slices",
+    "category": "meat",
+    "sha256": "0e6e848c50e8c1cd13a5d99e3df137f967f0104a53dbeaef632b0450b737949b",
+    "bytes": 31032,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "harissa": {
+    "displayName": "Harissa",
+    "category": "condiments",
+    "sha256": "be9157959ec7988a8ef0411a9cc236e1c36aef859ad97652edd1bd7c715a55cf",
+    "bytes": 43826,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "hazelnut-liqueur": {
+    "displayName": "Hazelnut Liqueur",
+    "category": "beverages",
+    "sha256": "a80b2511f66087877a0a6708148d75ec84e16f02286271d8633d5cdc3d10bb2b",
+    "bytes": 42950,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "hendersons-relish": {
+    "displayName": "Henderson's Relish",
+    "category": "condiments",
+    "sha256": "8b607a01aee69a2f6cac0aada76f27f67e67908fd0f03961de91848cdfce0d1d",
+    "bytes": 19514,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "herbs-de-provence": {
+    "displayName": "Herbs de Provence",
+    "category": "spices",
+    "sha256": "c68abf7de96950faee3d83ab43e1e4cd92466457bb9e1ccb9ad43cb552dde641",
+    "bytes": 44152,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "holy-basil-leaves": {
+    "displayName": "Holy Basil",
+    "category": "herbs",
+    "sha256": "56a15b82eba334bd7836583182e180bba36c001a980b2eafd8f4433f7408df9c",
+    "bytes": 85858,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "indian-bay-leaves": {
+    "displayName": "Indian Bay Leaves",
+    "category": "herbs",
+    "sha256": "8eecdc71bfd6bc62e142876a86827de734b5bededb8d8cb0524d4bbd6fa7e6a8",
+    "bytes": 43056,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "indian-curry-spice-paste": {
+    "displayName": "Indian Curry Paste",
+    "category": "condiments",
+    "sha256": "ba41ed7fbe929845d5aab80abae804a130974775b7756330e313b268ca3598ad",
+    "bytes": 71172,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "indian-red-chilli-powder": {
+    "displayName": "Indian Red Chilli Powder",
+    "category": "spices",
+    "sha256": "a5ce916c8129e98031dc6526694595b62582ddd963db6e7d9de9eec4a1f5fded",
+    "bytes": 65798,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "italian-seasoning": {
+    "displayName": "Italian Seasoning",
+    "category": "spices",
+    "sha256": "cfb8a026391dd007bf605f099b8b8de77f4f9506475005535a56dac114014bc0",
+    "bytes": 41474,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "kahk-spice-blend": {
+    "displayName": "Kahk Spice Blend",
+    "category": "spices",
+    "sha256": "33d67b2e7e78780ed3bca3c7fbbf90ce2eac9ed62d6981ccf578d2ee1dacd109",
+    "bytes": 59544,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "kalamata-olives": {
+    "displayName": "Kalamata Olives",
+    "category": "produce",
+    "sha256": "f2aeb0502231b769b11ca208e0fbb8e8d66c3a6dde65631f2a17d0e3671b4a63",
+    "bytes": 40890,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "kapia-pepper": {
+    "displayName": "Kapia Pepper",
+    "category": "produce",
+    "sha256": "47d7b601c3f80d7027364d46237b4b6f51409204fb36c30dce17507a256a80f5",
+    "bytes": 41420,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "kewra-water": {
+    "displayName": "Kewra Water",
+    "category": "pantry",
+    "sha256": "18e03c29dc78b31ae3b4a7bb7b730950b83bd2a838a8b07bf3f0c644e665430c",
+    "bytes": 32744,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "king-oyster-mushroom": {
+    "displayName": "King Oyster Mushroom",
+    "category": "produce",
+    "sha256": "5d285efbf76c87135c17660454e21c280be325778f71b176b631dad975eefcec",
+    "bytes": 45346,
+    "method": "new-picture",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "lacinato-kale": {
+    "displayName": "Lacinato Kale",
+    "category": "produce",
+    "sha256": "72d6b7d747f893cdbb872e6140c19aac7b01a4fb14653d0bf7d6790d81bf576e",
+    "bytes": 51478,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "lemongrass-paste": {
+    "displayName": "Lemongrass Paste",
+    "category": "condiments",
+    "sha256": "e095b661c40f8b7510b8523b605a88400d725b39c017c8af2ab2ae474b4005af",
+    "bytes": 40470,
+    "method": "atlas-retake",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "linguine": {
+    "displayName": "Linguine",
+    "category": "grains",
+    "sha256": "f46b9fcf77d08c527e5f8a77d924857494321748b413162693721a9ffddef1d2",
+    "bytes": 30068,
+    "method": "new-picture",
+    "reviewSha256": "0bba61637e3cea248eb33810529041beebb3abe4d6c91800ba78054b43d89a4a"
+  },
+  "long-sandwich-roll": {
+    "displayName": "Hoagie Roll",
+    "category": "bakery",
+    "sha256": "883fd342892ddd9b38be9533160b629dcffc1f15173cd1fda0a14305149eaf22",
+    "bytes": 41228,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "maldon-sea-salt": {
+    "displayName": "Maldon Sea Salt",
+    "category": "spices",
+    "sha256": "4eb8252bda92c6e4050b74f1089af65da9301853ceac20f08a766d7a2e465b79",
+    "bytes": 84040,
+    "method": "new-picture",
+    "reviewSha256": "0bba61637e3cea248eb33810529041beebb3abe4d6c91800ba78054b43d89a4a"
+  },
+  "mango-chutney": {
+    "displayName": "Mango Chutney",
+    "category": "condiments",
+    "sha256": "5d8ab8ed34d98390d603c1ca95622c92d2299789c2b58d225e921449eba9e38b",
+    "bytes": 43126,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "maple-sugar": {
+    "displayName": "Maple Sugar",
+    "category": "pantry",
+    "sha256": "72ffe055bdc3f634f1344a39578cc34f980284d22e49054634005886ce5f98fe",
+    "bytes": 44460,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "marinated-artichokes": {
+    "displayName": "Marinated Artichokes",
+    "category": "produce",
+    "sha256": "510ee9b96386c5d69090c9ccdeba46d003b3aa3026a130820d4aaea350938d6b",
+    "bytes": 59868,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "marinated-mackerel": {
+    "displayName": "Marinated Mackerel",
+    "category": "seafood",
+    "sha256": "cc29c3d4c90c4e097e83c97d3fb84d3a5d721168227c0d8a470cef0706221ab3",
+    "bytes": 53098,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "marsala-wine": {
+    "displayName": "Marsala Wine",
+    "category": "beverages",
+    "sha256": "8bbc004ca1f8206b3164af5ac16e95c3d47aedab3db5be86e53593f98ee49cb7",
+    "bytes": 30716,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "marzipan-paste": {
+    "displayName": "Marzipan",
+    "category": "pantry",
+    "sha256": "06a69ed03165f7726c7a9b8964d581e69dae0bd082b87fa203f898d53db9fb10",
+    "bytes": 39810,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "mashed-potatoes": {
+    "displayName": "Mashed Potatoes",
+    "category": "produce",
+    "sha256": "efb3259075231fc6c2a60c3aab44767c73cc39d7cc966f280475ae2ad118a9c7",
+    "bytes": 36460,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "mashed-sweet-potato": {
+    "displayName": "Mashed Sweet Potato",
+    "category": "produce",
+    "sha256": "b4d7f9ce417bc10c85365dff022d942becdca8047e0948103520bf10f2cdbb5d",
+    "bytes": 48554,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "mastic-crystals": {
+    "displayName": "Mastic Crystals",
+    "category": "spices",
+    "sha256": "7e0312b4270dfdb5ebdc5c18a7dfd6d8de27f9b87a1ca310c623c756501b0870",
+    "bytes": 45604,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "mushroom-stock": {
+    "displayName": "Mushroom Stock",
+    "category": "condiments",
+    "sha256": "19000c7fd6debaa652967f0e6f847a7519acc993fbea5176b1f4b3d7efcb4a69",
+    "bytes": 35492,
+    "method": "new-picture",
+    "reviewSha256": "8b622695d402eb64795cd7d97bea2c9a24759bca1545c7f6858ddcad63320bda"
+  },
+  "mussel": {
+    "displayName": "Mussel",
+    "category": "seafood",
+    "sha256": "ff931960f0e35b9ee2314fa89eaf587e20bc704a747fb17acb4088dc17e8e607",
+    "bytes": 35170,
+    "method": "new-picture",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "mustard": {
+    "displayName": "Mustard",
+    "category": "condiments",
+    "sha256": "e63cbc121a37dc6fc61f99591f36f3188e926374cbd03f68b1552b0e49f0ea5a",
+    "bytes": 59248,
+    "method": "new-picture",
+    "reviewSha256": "b451ea843bfeb6cf83ae581e9c10aa002518b4e49789d829909f013687894024"
+  },
+  "mustard-seed": {
+    "displayName": "Mustard Seed",
+    "category": "spices",
+    "sha256": "f8e33cad888c0ef1343e1c6dbe8949901ccbd2d8417c657bec2b3d6622700d71",
+    "bytes": 56434,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "natto": {
+    "displayName": "Natto",
+    "category": "legumes",
+    "sha256": "7bb210eaf8825f0feb55b5b7403cd1b10f07a8f9634478892cefb148abf90381",
+    "bytes": 46462,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "oil-cured-black-olives": {
+    "displayName": "Oil-Cured Black Olives",
+    "category": "produce",
+    "sha256": "a4aa0968aa8fff40c44bff1a48026abdff4d89c0e35b73ad275a9b7e192a8894",
+    "bytes": 59038,
+    "method": "new-picture",
+    "reviewSha256": "5e887e49cdcee81084386fe827104614a3f38aadecca2b500a9faf05f5486908"
+  },
+  "onion-crackers": {
+    "displayName": "Onion Crackers",
+    "category": "snacks",
+    "sha256": "1e20b27f908ce526a3648b85a740e6da2f10ccc7d02bf28872413dcb55138123",
+    "bytes": 49448,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "orange-flavour-extract": {
+    "displayName": "Orange Extract",
+    "category": "pantry",
+    "sha256": "ce391d735ca70e1174cdb4cf3a0bae6d007264b7babfa05f69b3240e33da48b3",
+    "bytes": 42468,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "paneer": {
+    "displayName": "Paneer",
+    "category": "dairy",
+    "sha256": "b1dc169ab8f3e11f039117404cfdd156d7d2ed5f61f88a00727e9c0a9bba3c2b",
+    "bytes": 51544,
+    "method": "new-picture",
+    "reviewSha256": "a940c5134a4785414e99f98a35fd0c503869a937fd7d8f5cc51511b44183d383"
+  },
+  "pasilla-chili": {
+    "displayName": "Pasilla Chili",
+    "category": "spices",
+    "sha256": "d00e14d1a3a2b0195de70c9dc3e00c66f8654d92ec534942dbcdae23ac1dbb73",
+    "bytes": 45906,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "pastry-flour": {
+    "displayName": "Pastry Flour",
+    "category": "grains",
+    "sha256": "4762c0c19f7c9d08888dcd253eb16395b62946d96f8848803ac8c35379414b1f",
+    "bytes": 98264,
+    "method": "new-picture",
+    "reviewSha256": "a595b66a7fff9440db14f21c3fa8e1d7d917bf3bdc1a911168f7a8e105bd936c"
+  },
+  "peri-peri-seasoning": {
+    "displayName": "Peri-Peri Seasoning",
+    "category": "pantry",
+    "sha256": "bc17e44ca9868f00232dcbdd5093df210344450f4d19c42e7448ea2ff33d3ef2",
+    "bytes": 52734,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "pickled-guindilla-chilies": {
+    "displayName": "Pickled Guindilla Chilies",
+    "category": "condiments",
+    "sha256": "b2e20802a241a2411141b8c11189ca6135c65e5ab1cfc477e1ae5af878b0ff3b",
+    "bytes": 39884,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "pineapple-in-juice": {
+    "displayName": "Pineapple in Juice",
+    "category": "produce",
+    "sha256": "8b50ea566b6ba4cfeadfdc06e410d80417779e135ced1a296c6ff5ce1e9b4daa",
+    "bytes": 48022,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "plain-coconut-water": {
+    "displayName": "Coconut Water",
+    "category": "beverages",
+    "sha256": "e03cf3474f3d3c261543e4fd424fcb519ae176e0901121ee8c3720165622d558",
+    "bytes": 40800,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "plant-based-chicken-schnitzel": {
+    "displayName": "Plant-based Chicken Schnitzel",
+    "category": "frozen",
+    "sha256": "20a53d0438239b048e4e4029ba1d504638cc2e42fff29e68ba5de580a24c4c1c",
+    "bytes": 55674,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "planted-chicken-tikka-skewers": {
+    "displayName": "planted.chicken Tikka Skewers (Plant-Based)",
+    "category": "prepared-foods",
+    "sha256": "7932ab5378ca796833cbbea970099057eb331d62de23784f990acc26bc7d6d91",
+    "bytes": 36970,
+    "method": "new-picture",
+    "reviewSha256": "0cbc586c0d28d136d7372dbb9787b8f8d1fa1c56ff9915c9a7d897fbc95f1c53"
+  },
+  "polenta": {
+    "displayName": "Polenta",
+    "category": "grains",
+    "sha256": "d3b7ab74521c8efddf43ae83bafc567737f35b58473b06653beb7823d4bbdb2b",
+    "bytes": 92258,
+    "method": "new-picture",
+    "reviewSha256": "a595b66a7fff9440db14f21c3fa8e1d7d917bf3bdc1a911168f7a8e105bd936c"
+  },
+  "pork-chops": {
+    "displayName": "Pork Chops",
+    "category": "meat",
+    "sha256": "7b07fe506911f3f2d9eed4db91a93410fe9dc4f8e17048d61fdbfd9b47c26123",
+    "bytes": 62522,
+    "method": "new-picture",
+    "reviewSha256": "9b98d6a95247bb1e6b9e9ea5fe30078bc91de0a90f7403ad96fd0318ffe4279e"
+  },
+  "pork-hock": {
+    "displayName": "Pork Hock",
+    "category": "meat",
+    "sha256": "8686dbdb43a1b6071c7e805a35f096971b14dbc3ca5aeb8b74d6a5d544861158",
+    "bytes": 41390,
+    "method": "new-picture",
+    "reviewSha256": "e9aa7efe538cc90029786be79a05debf9232c54284c3b203e3018a45be210e97"
+  },
+  "prawn-crackers": {
+    "displayName": "Prawn Crackers",
+    "category": "pantry",
+    "sha256": "1e20b27f908ce526a3648b85a740e6da2f10ccc7d02bf28872413dcb55138123",
+    "bytes": 49448,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "preserved-anchovies": {
+    "displayName": "Preserved Anchovies",
+    "category": "seafood",
+    "sha256": "c49b173eefa08ea20cfd0a991162704951b959e2a157d4c45c5aeb16a76c6d4f",
+    "bytes": 38838,
+    "method": "new-picture",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "pumpkin-seed-oil-unspecified": {
+    "displayName": "Pumpkin Seed Oil (Unspecified Product)",
+    "category": "pantry",
+    "sha256": "9dc95d78eb12544b76081ff218234c28cea4346ef68633001b0ab9ce851b9beb",
+    "bytes": 35418,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "rainbow-nonpareils": {
+    "displayName": "Rainbow Nonpareils",
+    "category": "pantry",
+    "sha256": "7363fa6589a2e0311b9cb4f1fc6d31a9b3d8e07c2954cb50718d335966ab196a",
+    "bytes": 69448,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "red-onion": {
+    "displayName": "Red Onion",
+    "category": "produce",
+    "sha256": "9523aebe58208a2f91cc1986384169978eafd2d209bebef41876e5b452b5da1d",
+    "bytes": 38014,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "red-pepper-flakes": {
+    "displayName": "Red Pepper Flakes",
+    "category": "spices",
+    "sha256": "56933dc866397f6a2a119a5e6d7fd118726935a5c0d166103e7b9cf0b68b2acd",
+    "bytes": 43302,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "red-pesto-unspecified": {
+    "displayName": "Red Pesto (Unspecified Formula)",
+    "category": "condiments",
+    "sha256": "c9a301be37bb0954827bc125a22b16f1c9233d77b3012924b71b6e78913b0b38",
+    "bytes": 43480,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "red-wine": {
+    "displayName": "Red Wine",
+    "category": "beverages",
+    "sha256": "25290f414610e9c2b57200c6bbfe4bcd9cdf53dc59d809db49c4413be612bf03",
+    "bytes": 19160,
+    "method": "new-picture",
+    "reviewSha256": "e9aa7efe538cc90029786be79a05debf9232c54284c3b203e3018a45be210e97"
+  },
+  "rendered-frying-fat-unspecified": {
+    "displayName": "Rendered Frying Fat (Source Choice Unspecified)",
+    "category": "fats",
+    "sha256": "f697b69216242043b176f52c59d08531b7f3312e8b4e73b941e35110167e451f",
+    "bytes": 73010,
+    "method": "new-picture",
+    "reviewSha256": "9f95342d1ff88522457a828d454304e2868a50a73c10dca8850740fda53ca5f3"
+  },
+  "requeijao-cremoso": {
+    "displayName": "Requeijão",
+    "category": "dairy",
+    "sha256": "2333928f6178978d099b852e34b8866f61f747673c3feb47d30094aa8c12318b",
+    "bytes": 39644,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "rice-bran-oil": {
+    "displayName": "Rice Bran Oil",
+    "category": "pantry",
+    "sha256": "b05cf8663b47186b12aab600b34e81ef16f34d2cdb70e94c50a08cad2add482b",
+    "bytes": 39420,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "rice-flour": {
+    "displayName": "Rice Flour",
+    "category": "pantry",
+    "sha256": "ee171409b21893c3a7d4f0c514d1fa3fca71735945630941a2c16e5986c4f946",
+    "bytes": 35140,
+    "method": "atlas-retake",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "rice-water-unspecified": {
+    "displayName": "Rice Water (Unspecified Rinse)",
+    "category": "liquids",
+    "sha256": "023b49db92d8006f22277ba70cb97bf5694cc1e2eaec1297ae0bdcc951eb532e",
+    "bytes": 39444,
+    "method": "new-picture",
+    "reviewSha256": "5e887e49cdcee81084386fe827104614a3f38aadecca2b500a9faf05f5486908"
+  },
+  "rose-water": {
+    "displayName": "Rose Water",
+    "category": "pantry",
+    "sha256": "3dfea6344d92b0a4ff4e45bf56ac35afbe39b5873ba221929333fc9af5f72919",
+    "bytes": 30294,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "rotisserie-chicken": {
+    "displayName": "Rotisserie Chicken",
+    "category": "meat",
+    "sha256": "d0340392ca9f06bde313c0fb41221000258a0bdada2a6b9a32f37bb3ad9072b0",
+    "bytes": 59464,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "saeujeot": {
+    "displayName": "Salted Fermented Shrimp",
+    "category": "seafood",
+    "sha256": "afb9fc963d0f671583bf092478ec43371ac8e33498e46b740ca96f3e347c82ac",
+    "bytes": 57040,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "saffron": {
+    "displayName": "Saffron",
+    "category": "spices",
+    "sha256": "56894608579efba3b497ef402f67efe834dbc130266a20abb3d44ad4a50155a3",
+    "bytes": 64208,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "sake": {
+    "displayName": "Sake",
+    "category": "beverages",
+    "sha256": "f5a2d3e0dd67649340cb77396f5cd544d4d123507e0ff3830706efc8d81b2842",
+    "bytes": 24028,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "salted-serving-cheese": {
+    "displayName": "Salted Serving Cheese",
+    "category": "dairy",
+    "sha256": "acf99e67fcc7755df3b719d0e5254944ee7ff6fd55bf726f6162b9afacf113db",
+    "bytes": 53862,
+    "method": "new-picture",
+    "reviewSha256": "3f6011f8cabf9e493c8cef7fe1f308a78e58c5a33a483b2ff56802251ba7f8ab"
+  },
+  "salted-shrimp-or-salt": {
+    "displayName": "Salted Shrimp or Salt",
+    "category": "pantry",
+    "sha256": "46b69664562cd254da9faed0ded72cef0ac4ad55f285bbafbba93c9ce9074d93",
+    "bytes": 58612,
+    "method": "new-picture",
+    "reviewSha256": "b451ea843bfeb6cf83ae581e9c10aa002518b4e49789d829909f013687894024"
+  },
+  "sardines-in-oil": {
+    "displayName": "Sardines in Oil",
+    "category": "seafood",
+    "sha256": "fe1e6609556786ee847b4687e7923c8bdcab536d6ffc7f70e0b0203c62e98cc9",
+    "bytes": 44394,
+    "method": "new-picture",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "seasoned-salt": {
+    "displayName": "Seasoned Salt",
+    "category": "spices",
+    "sha256": "23ea01241c6485b292368c524dd134e6064d45439c8d1132c3390977b6cb2629",
+    "bytes": 71332,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "sesame-oil": {
+    "displayName": "Sesame Oil",
+    "category": "pantry",
+    "sha256": "9d1d59da1cb98bb36837c627c5a30b81f7e9608e69dda092d2724ad66d1e1b9f",
+    "bytes": 20228,
+    "method": "new-picture",
+    "reviewSha256": "e9aa7efe538cc90029786be79a05debf9232c54284c3b203e3018a45be210e97"
+  },
+  "shaoxing-wine": {
+    "displayName": "Shaoxing Wine",
+    "category": "condiments",
+    "sha256": "c33a55feb35531d44f283cb5bc8f0be4626b45dbda3e97aad6eddce9ef09c268",
+    "bytes": 30418,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "shrimp": {
+    "displayName": "Shrimp",
+    "category": "seafood",
+    "sha256": "3a42a5aff40b83fe2c6c02a51e09564bdfa13aae7643d07220d57333938292b6",
+    "bytes": 67426,
+    "method": "new-picture",
+    "reviewSha256": "3f6011f8cabf9e493c8cef7fe1f308a78e58c5a33a483b2ff56802251ba7f8ab"
+  },
+  "shrimp-cocktail-sauce": {
+    "displayName": "Cocktail Sauce",
+    "category": "condiments",
+    "sha256": "91e088820c607065bccb9fda877bd27301f9d2973bf02044e6219bba659afca9",
+    "bytes": 53102,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "slivered-almonds": {
+    "displayName": "Slivered Almonds",
+    "category": "nuts",
+    "sha256": "5675cd1b6b7a7e88ef08cd8e243347561324ee53a2240b169e7aea6389f2e3f6",
+    "bytes": 47514,
+    "method": "new-picture",
+    "reviewSha256": "163905659e929f32ad84037c6234bf2c11ba4bffb67218c2b6a7eb05e9288160"
+  },
+  "smen-aged-butter": {
+    "displayName": "Smen",
+    "category": "dairy",
+    "sha256": "fc911048dc752d0f06aeafda86baad0987c2986566c65a398c14662caf4d3359",
+    "bytes": 51066,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "smoked-pork-unspecified": {
+    "displayName": "Smoked Pork (Cut Unspecified)",
+    "category": "meat",
+    "sha256": "a46c10b8e3880ec0149f97afd17fa66a4a0006dc85ddbe1c0e1cab8f44380543",
+    "bytes": 76360,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "smoked-turkey-wings": {
+    "displayName": "Smoked Turkey Wings",
+    "category": "meat",
+    "sha256": "3ecedf0921b9d60411aff9fa7436ac9d385944e0b2322c65ad76fa02a6239d60",
+    "bytes": 52004,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "somyeon-noodles-unspecified": {
+    "displayName": "Somyeon (Unspecified Product)",
+    "category": "grains",
+    "sha256": "270e6d96b702db9aabe08be7d19d2174d512df46122256fc268273691176afaf",
+    "bytes": 25410,
+    "method": "new-picture",
+    "reviewSha256": "0a4529f5e1dce95fe54d5d1f9e78c51dc181890b0e16dd8611e024d5cb01604d"
+  },
+  "soy-sauce": {
+    "displayName": "Soy Sauce",
+    "category": "condiments",
+    "sha256": "906c4943e22848622834dacc8aedf09596d6d3a6314e3e55af0c49783a1c5e25",
+    "bytes": 34054,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "ssamjang": {
+    "displayName": "Ssamjang",
+    "category": "condiments",
+    "sha256": "33f8d7f2d6f9a3c8f1b7acebad087aa2c43ca8dfa967a13fd7aa87713fe2282d",
+    "bytes": 42868,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "sweet-chili-sauce": {
+    "displayName": "Sweet Chili Sauce",
+    "category": "condiments",
+    "sha256": "e9f20e47415dc1b1c579ab591248aaff1e1632e27ab685437005fea23fe23161",
+    "bytes": 62238,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "sweet-paprika": {
+    "displayName": "Sweet Paprika",
+    "category": "spices",
+    "sha256": "125cf4d301aedaf2120fe2a3f1132ee251acb269610bcaa70faf54e31da4e05f",
+    "bytes": 39958,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "sweet-pistachio-cream": {
+    "displayName": "Sweet Pistachio Spread",
+    "category": "pantry",
+    "sha256": "9d29e6a8306e21fd19b827d49486ee2a932590a9e210c1a4094746b337709744",
+    "bytes": 44568,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "sweetened-condensed-milk": {
+    "displayName": "Sweetened Condensed Milk",
+    "category": "pantry",
+    "sha256": "903d15b1c6dc947b0638b6a018855c95239707ba1b308a04a49f3219421aea80",
+    "bytes": 36188,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "szechuan-peppercorn": {
+    "displayName": "Szechuan Peppercorn",
+    "category": "spices",
+    "sha256": "978426a3e48029630c5cf5f5839a37d55897872ffc01d8bcaff692660775cf95",
+    "bytes": 56154,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "tahini": {
+    "displayName": "Tahini",
+    "category": "condiments",
+    "sha256": "dae93727f3d0a53d8312e98f23354c9e6f7b5cebd5e3c118b9bfdb4a1a16bafe",
+    "bytes": 16584,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "tamari": {
+    "displayName": "Tamari",
+    "category": "condiments",
+    "sha256": "4a556f2a8038791b34f3436f46eb60bb5ca43d953c0c8f6177763929d2cb203f",
+    "bytes": 33244,
+    "method": "new-picture",
+    "reviewSha256": "59439faabed335ac6a6f7250399202a0a149079974b5b71098ed11c06dfd52ff"
+  },
+  "telemea-cheese": {
+    "displayName": "Telemea",
+    "category": "dairy",
+    "sha256": "b7a6d53531084fadb03dff54c103aefe64274fed7464d4d4e66e8f428af35f6f",
+    "bytes": 47654,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "toasted-kataifi": {
+    "displayName": "Toasted Kataifi",
+    "category": "bakery",
+    "sha256": "38253855b24b80d4f891e7a610e33a6b4c2d51f4509f9b2a6ae3ff6abcc5f0c1",
+    "bytes": 73582,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "umeboshi-plums": {
+    "displayName": "Umeboshi",
+    "category": "produce",
+    "sha256": "65c2c9426d7359936c2e35ccb1f4744dbcd0a7e5930e46627c9f112c945aae1d",
+    "bytes": 55588,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "unsweetened-chocolate": {
+    "displayName": "Unsweetened Chocolate",
+    "category": "pantry",
+    "sha256": "93759f54977c5fd4c38d68ba24ca0109b38aca5260712b3fe2df1fc91d549453",
+    "bytes": 34430,
+    "method": "new-picture",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "vanilla-almond-bark": {
+    "displayName": "Vanilla Almond Bark",
+    "category": "pantry",
+    "sha256": "81e3db0a88a83355a5ce065b9a36abd32ecff1b9bb80da86c65822f9dffc105d",
+    "bytes": 37062,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "vanilla-bean": {
+    "displayName": "Vanilla Bean",
+    "category": "pantry",
+    "sha256": "d464ec751acd13aa83fed955609ca5c219028612191ef0f0653fff58ec5e313d",
+    "bytes": 40034,
+    "method": "new-picture",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "vanilla-extract": {
+    "displayName": "Vanilla Extract",
+    "category": "spices",
+    "sha256": "4fcbcc3cc9cb980bc10692606efe3d19a8db59317d1908f964f93d5c58b0b823",
+    "bytes": 47400,
+    "method": "new-picture",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "vanilla-protein-powder": {
+    "displayName": "Vanilla Protein Powder",
+    "category": "pantry",
+    "sha256": "e25945a7030536cd4db95f8108917e2b9e93cee014ac486068f4dcb77b979be8",
+    "bytes": 54100,
+    "method": "new-picture",
+    "reviewSha256": "3f6011f8cabf9e493c8cef7fe1f308a78e58c5a33a483b2ff56802251ba7f8ab"
+  },
+  "vanilla-sugar-or-extract-or-pod": {
+    "displayName": "Vanilla Sugar, Extract or Pod",
+    "category": "pantry",
+    "sha256": "fabb0ea2fb5eeeb6ca4373d4b967331f4a526d7c0670b6ef3ae7bdfa31a88595",
+    "bytes": 64890,
+    "method": "new-picture",
+    "reviewSha256": "8b622695d402eb64795cd7d97bea2c9a24759bca1545c7f6858ddcad63320bda"
+  },
+  "vegan-mayonnaise": {
+    "displayName": "Vegan Mayonnaise",
+    "category": "condiments",
+    "sha256": "2dc0a8adf9e58f0a5f85cd751f0f174bba071fc14ded31787f8769067f606f01",
+    "bytes": 48886,
+    "method": "new-picture",
+    "reviewSha256": "5e887e49cdcee81084386fe827104614a3f38aadecca2b500a9faf05f5486908"
+  },
+  "vegetable-broth": {
+    "displayName": "Vegetable Broth",
+    "category": "condiments",
+    "sha256": "b06a7ae64f1183631183838baa8f5189271eb8fc2e32122f252c54f351d22e8c",
+    "bytes": 38746,
+    "method": "new-picture",
+    "reviewSha256": "8b622695d402eb64795cd7d97bea2c9a24759bca1545c7f6858ddcad63320bda"
+  },
+  "vegetarian-chicken-burger-patties": {
+    "displayName": "Vegetarian Chicken Burger Patties",
+    "category": "meat-alternatives",
+    "sha256": "8b2e79d9a24baead7c00a0004685a3d87edaa67f307c90e9ae4d94312e65c39e",
+    "bytes": 48638,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "water-chestnut": {
+    "displayName": "Water Chestnut",
+    "category": "produce",
+    "sha256": "7e9962abdb1c328ac79388429efe65c0b60f49b27aa4081679225185da853b65",
+    "bytes": 45404,
+    "method": "new-picture",
+    "reviewSha256": "f087d4e411cb79071a788d125f8879406ea317d4ac48a1100a3c63156a346deb"
+  },
+  "whipping-cream": {
+    "displayName": "Whipping Cream",
+    "category": "dairy",
+    "sha256": "8b6761d1110ebfa36a902386996633b8432e860f8bfbbe6366e890c37caafb6f",
+    "bytes": 26028,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "white-vinegar": {
+    "displayName": "White Vinegar",
+    "category": "spices",
+    "sha256": "7c1e03772ab6a4524ed6be1dd9d09a62565e3c13852341452c9bfcaad31d1b15",
+    "bytes": 23662,
+    "method": "new-picture",
+    "reviewSha256": "e13a4a7f93b00ae0557b278268245b7e30adb4b5517be33c06cfd5e1b4edcb23"
+  },
+  "white-wine": {
+    "displayName": "White Wine",
+    "category": "beverages",
+    "sha256": "d9c714a653e6cdd6e2481a10cde414b450c832b671bb92aeb3ff7e013ae400d9",
+    "bytes": 17152,
+    "method": "new-picture",
+    "reviewSha256": "8583bd1870c74a1abe9c38c5de721a851fffaaeeec8e064ec914397bea1260e7"
+  },
+  "whole-ancho-chilli": {
+    "displayName": "Ancho Chilli",
+    "category": "spices",
+    "sha256": "91ab657d7148b5cd773ad677175142d1f93ac9aff66608f1cf348766df40339b",
+    "bytes": 71632,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "whole-cloves": {
+    "displayName": "Whole Cloves",
+    "category": "spices",
+    "sha256": "e548d6d1f2657cb7a4a2ce70764dbc63decf92ce994985d8a34d76dfbf4ec9be",
+    "bytes": 41770,
+    "method": "atlas-retake",
+    "reviewSha256": "f5e1337da6e49094e2ca0be0a67add90f2e4ec63b83940da0bf2fe547c7d2522"
+  },
+  "whole-grain-mustard": {
+    "displayName": "Whole Grain Mustard",
+    "category": "condiments",
+    "sha256": "5bdd8f1b54f0781f9dd08636d3dd55a513eb3f6f24324c955a1433aef52a10df",
+    "bytes": 36298,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "whole-milk": {
+    "displayName": "Whole Milk",
+    "category": "dairy",
+    "sha256": "280f1afc770a19dc48bf47b3004f30f4a05608b44874923423dcad35a13478e2",
+    "bytes": 21320,
+    "method": "new-picture",
+    "reviewSha256": "d6d90905e4d84df8f551e6650d9e35e068d04dbc985a7c3a3e425e25d23a4bc8"
+  },
+  "whole-sea-bass": {
+    "displayName": "Whole Sea Bass",
+    "category": "seafood",
+    "sha256": "5c51da73d91acfe4760345982e61791de0e8fc2705ed0b90b22dc1a382b2f81c",
+    "bytes": 27926,
+    "method": "atlas-retake",
+    "reviewSha256": "45003b5ee1e6fddf4ad7d02bf27f22b0e560c06dcd267a7a7ec6314c1b4053d0"
+  },
+  "yellow-mustard": {
+    "displayName": "Yellow Mustard",
+    "category": "condiments",
+    "sha256": "f8d87945538dda4004f67c79d454cf79b010a81ab022ff69c00385e2d5b61974",
+    "bytes": 18620,
+    "method": "atlas-retake",
+    "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
+  },
+  "zaatar-blend": {
+    "displayName": "Za'atar",
+    "category": "spices",
+    "sha256": "e73bc45360a77b7138acac9b8402d57a53a0cd2bc5fa32f9db1712ad81936440",
+    "bytes": 81624,
+    "method": "new-picture",
+    "reviewSha256": "a595b66a7fff9440db14f21c3fa8e1d7d917bf3bdc1a911168f7a8e105bd936c"
+  }
+}

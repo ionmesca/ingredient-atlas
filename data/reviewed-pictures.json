@@ -735,6 +735,14 @@
     "method": "atlas-retake",
     "reviewSha256": "05e7b7f1359c0b2805ae872573ae8d9de6fbe7ee44523485b0e6ce4e2cd85fd1"
   },
+  "golden-caster-sugar": {
+    "displayName": "Golden Caster Sugar",
+    "category": "pantry",
+    "sha256": "6e7dead0e136521a58f538afe70eba32dfb2da79c8d0a52fe6e7c895bf4a7fb3",
+    "bytes": 69954,
+    "method": "new-picture",
+    "reviewSha256": "ee16985b9964e37eb21bcfe6d85ac34ecdaf9a5d939efc825bbb5b750693b2d6"
+  },
   "golden-seedless-raisins": {
     "displayName": "Golden Raisins",
     "category": "produce",

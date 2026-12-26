@@ -52,7 +52,7 @@ https://huggingface.co/datasets/ionicam/ingredient-atlas
 
 ## Reviewed ingredient pictures
 
-The GitHub checkout includes [reviewed transparent pictures](data/reviewed-pictures.json) for 218 ingredient names. Each picture is a 512 × 512 WebP. The index records the file size, image checksum, review checksum and whether the picture was newly generated or reframed. Some ingredients share a picture.
+The GitHub checkout includes [reviewed transparent pictures](data/reviewed-pictures.json) for 219 ingredient names. Each picture is a 512 × 512 WebP. The index records the file size, image checksum, review checksum and whether the picture was newly generated or reframed. Some ingredients share a picture.
 
 With this checkout, `getIngredientImage("bacon")` prefers the reviewed picture and falls back to the dataset when one is unavailable. Raw bacon and `bacon-bits` have separate pictures, as do `pork-chops` and `boneless-pork-chops`. Picture-only entries add no nutrition facts or aliases.
 

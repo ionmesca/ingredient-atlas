@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url"
 const manifestPath = fileURLToPath(new URL("../data/manifest.compact.json", import.meta.url))
 
 let cachedManifest
+let reviewedPictures
 
 export function loadManifest() {
   if (!cachedManifest) {
@@ -35,6 +36,37 @@ export function getCatalogItemImage(value, options = {}) {
   const manifest = loadManifest()
   const slug = normalizeCatalogSlug(value)
   const record = manifest.recordsBySlug[slug] ?? manifest.aliases[slug]
+  // Dataset hosts may only carry the original variants. Never silently send a
+  // request for a repository file to an existing dataset URL.
+  const reviewed = options.variant === "reviewedWebp512"
+  if (reviewed || (!options.baseUrl && !options.variant)) {
+    reviewedPictures ??= JSON.parse(readFileSync(new URL("../data/reviewed-pictures.json", import.meta.url), "utf8"))
+    const key = record?.slug ?? slug
+    if (Object.hasOwn(reviewedPictures, key)) {
+      if (options.kind && options.kind !== "food") return null
+      const picture = reviewedPictures[key]
+      const path = `data/reviewed/${picture.sha256}.webp`
+      return {
+        slug: key,
+        displayName: picture.displayName,
+        kind: "food",
+        category: picture.category,
+        path,
+        url: options.baseUrl ? joinUrl(options.baseUrl, path) : undefined,
+        sha256: picture.sha256,
+        license: { status: "CC0-1.0", recommended: "CC0-1.0" },
+        review: {
+          imageJobStatus: "approved",
+          datasetStatus: "reviewed-picture",
+          duplicateApprovedJobs: 0,
+          reviewSha256: picture.reviewSha256,
+          method: picture.method,
+        },
+      }
+    }
+    if (reviewed) return null
+  }
+
   if (!record) return null
   if (options.kind && resolveRecordKind(record) !== options.kind) return null
 

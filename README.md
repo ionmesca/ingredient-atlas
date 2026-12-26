@@ -50,6 +50,21 @@ Or use the dataset files directly from Hugging Face:
 
 https://huggingface.co/datasets/ionicam/ingredient-atlas
 
+## Reviewed ingredient pictures
+
+The GitHub checkout includes [reviewed transparent pictures](data/reviewed-pictures.json) for 218 ingredient names. Each picture is a 512 × 512 WebP. The index records the file size, image checksum, review checksum and whether the picture was newly generated or reframed. Some ingredients share a picture.
+
+With this checkout, `getIngredientImage("bacon")` prefers the reviewed picture and falls back to the dataset when one is unavailable. Raw bacon and `bacon-bits` have separate pictures, as do `pork-chops` and `boneless-pork-chops`. Picture-only entries add no nutrition facts or aliases.
+
+```js
+import { getIngredientImage } from "./src/index.js"
+
+const picture = getIngredientImage("mushroom-stock", { variant: "reviewedWebp512" })
+console.log(picture?.path) // Relative to the repository root
+```
+
+The explicit `reviewedWebp512` variant returns `null` when no reviewed picture exists. If you supply a base URL with that variant, point it at a copy of this repository that serves `data/reviewed/`. Existing dataset URLs keep using their original images by default. You can also request `webp512`, `png512` or `original` directly. This GitHub update leaves the separately hosted dataset and published npm release unchanged.
+
 ## Catalog helpers
 
 The resolver has catalog-named helpers for food, household, personal-care, and pet shopping items:
